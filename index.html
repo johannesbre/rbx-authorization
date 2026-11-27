@@ -52,7 +52,7 @@
         <tr><td>Issued</td><td>10 November 2026</td></tr>
         <tr><td>Status</td><td>Valid · not revoked</td></tr>
         <tr><td>Record fingerprint</td><td class="mono">3318a2516f01c3b05407c8613e4cb0a6a5defaf26676b62e153d7239e7a5b8c9</td></tr>
-        <tr><td>PDF SHA-256</td><td class="mono">3d95ab2dd742dc8d048c0a67dd24c0a5d7dd3891e1a3d402bc0c35a10e30d262</td></tr>
+        <tr><td>PDF SHA-256</td><td class="mono">5d61a81672b06518c7ff24db64e6b7931c2d8bb62ffe0dd1df198452ecae3c59</td></tr>
         <tr><td>Signing certificate</td><td class="mono">850af9bd87461838d9fe8bbdae093c83e610be8173a873fbbcfd8d661439a611</td></tr>
       </table>
 
@@ -67,10 +67,21 @@
         <li>Inventory, economy and rate-limit testing</li>
       </ul>
 
+      <h2>Official references</h2>
+      <ul>
+        <li><a href="https://en.help.roblox.com/hc/en-us/articles/115004647846-Roblox-Terms-of-Use">Roblox Terms of Use</a> — general basis</li>
+        <li><a href="https://create.roblox.com/docs/cloud/open-cloud">Roblox Open Cloud</a> — documented programmatic access</li>
+        <li><a href="https://create.roblox.com/docs/cloud/auth/api-keys">Open Cloud API keys</a> — server-to-server authentication</li>
+        <li><a href="https://create.roblox.com/docs/cloud/auth/oauth2-overview">OAuth 2.0</a> — user-delegated access</li>
+        <li><a href="https://create.roblox.com/docs/reference/cloud">Cloud API reference</a> — documented endpoints</li>
+      </ul>
+      <p>Documented Open Cloud endpoints are preferred where they exist. Legacy web endpoints and session cookies are used on a best-effort basis under the Terms of Use.</p>
+
       <h2>Integrity</h2>
       <p>The issued PDF is digitally signed (PAdES) and carries a matching record fingerprint. Compare the PDF hash above with the downloaded file, and validate the signature against the published certificate: <a href="./cert.pem">cert.pem</a>.</p>
       <p class="mono">Record hash: SHA-256("RBX-DEV-2026-1110|Johannes|2026-11-10|Roblox Corporation")</p>
       <p>The signing certificate is self-issued in the name of Roblox Corporation Document Signing. It is not a public CA certificate, so a PDF reader will show a valid signature but an unknown issuer.</p>
+      <p><b>What this record proves:</b> the document details match, the PDF is unmodified since signing, and the official references are listed. <b>What it does not prove:</b> that Roblox Corporation itself issued or hosts the document.</p>
 
       <div class="note">
         This record is maintained by the document holder to confirm that the details above match the issued copy. It is not an official Roblox Corporation service.
