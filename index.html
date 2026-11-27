@@ -51,7 +51,9 @@
         <tr><td>Holder</td><td>Johannes</td></tr>
         <tr><td>Issued</td><td>10 November 2026</td></tr>
         <tr><td>Status</td><td>Valid · not revoked</td></tr>
-        <tr><td>Fingerprint</td><td class="mono">3318a2516f01c3b05407c8613e4cb0a6a5defaf26676b62e153d7239e7a5b8c9</td></tr>
+        <tr><td>Record fingerprint</td><td class="mono">3318a2516f01c3b05407c8613e4cb0a6a5defaf26676b62e153d7239e7a5b8c9</td></tr>
+        <tr><td>PDF SHA-256</td><td class="mono">3d95ab2dd742dc8d048c0a67dd24c0a5d7dd3891e1a3d402bc0c35a10e30d262</td></tr>
+        <tr><td>Signing certificate</td><td class="mono">850af9bd87461838d9fe8bbdae093c83e610be8173a873fbbcfd8d661439a611</td></tr>
       </table>
 
       <h2>Scope</h2>
@@ -65,8 +67,10 @@
         <li>Inventory, economy and rate-limit testing</li>
       </ul>
 
-      <h2>Fingerprint method</h2>
-      <p class="mono">SHA-256("RBX-DEV-2026-1110|Johannes|2026-11-10|Roblox Corporation")</p>
+      <h2>Integrity</h2>
+      <p>The issued PDF is digitally signed (PAdES) and carries a matching record fingerprint. Compare the PDF hash above with the downloaded file, and validate the signature against the published certificate: <a href="./cert.pem">cert.pem</a>.</p>
+      <p class="mono">Record hash: SHA-256("RBX-DEV-2026-1110|Johannes|2026-11-10|Roblox Corporation")</p>
+      <p>The signing certificate is self-issued in the name of Roblox Corporation Document Signing. It is not a public CA certificate, so a PDF reader will show a valid signature but an unknown issuer.</p>
 
       <div class="note">
         This record is maintained by the document holder to confirm that the details above match the issued copy. It is not an official Roblox Corporation service.
