@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Verification record · RBX-DEV-2026-1110</title>
+<style>
+  :root { --red:#e2231a; --ink:#181818; --muted:#6b6b6b; --line:#e6e6e6; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:#f6f6f4; color:var(--ink); font:16px/1.55 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif; }
+  .wrap { max-width: 720px; margin: 48px auto; padding: 0 20px; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:14px; overflow:hidden; box-shadow:0 8px 30px rgba(0,0,0,.05); }
+  .bar { height:5px; background:var(--red); }
+  .inner { padding: 34px 36px 30px; }
+  .brand { display:flex; align-items:center; gap:10px; margin-bottom:26px; }
+  .mark { width:26px; height:26px; background:var(--red); border-radius:3px; transform:rotate(-9deg); position:relative; }
+  .mark::after { content:""; position:absolute; left:8px; top:8px; width:10px; height:10px; background:#fff; border-radius:1px; transform:rotate(9deg); }
+  .brand b { letter-spacing:.16em; font-size:14px; }
+  h1 { font-size:26px; margin:0 0 4px; letter-spacing:-.01em; }
+  .sub { color:var(--muted); font-size:13px; margin-bottom:24px; }
+  .pill { display:inline-flex; align-items:center; gap:7px; background:#eef9f0; color:#1e7a35; border:1px solid #cdebd4; padding:6px 12px; border-radius:99px; font-size:13px; font-weight:600; margin-bottom:26px; }
+  .dot { width:7px; height:7px; border-radius:50%; background:#28a745; }
+  table { width:100%; border-collapse:collapse; font-size:14.5px; }
+  td { padding:11px 0; border-bottom:1px solid var(--line); vertical-align:top; }
+  td:first-child { width:170px; color:var(--muted); }
+  td:last-child { font-weight:500; }
+  tr:last-child td { border-bottom:0; }
+  .mono { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-size:12.5px; word-break:break-all; }
+  h2 { font-size:12px; text-transform:uppercase; letter-spacing:.12em; color:var(--muted); margin:30px 0 10px; }
+  p { font-size:14px; color:#333; margin:8px 0; }
+  ul { font-size:14px; color:#333; padding-left:20px; margin:8px 0; }
+  li { margin:3px 0; }
+  .note { background:#faf9f7; border:1px solid var(--line); border-radius:10px; padding:14px 16px; font-size:13px; color:#555; margin-top:26px; }
+  .foot { display:flex; justify-content:space-between; gap:16px; font-size:12px; color:#8a8a8a; margin-top:22px; }
+  a { color:var(--red); }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="card">
+    <div class="bar"></div>
+    <div class="inner">
+      <div class="brand"><div class="mark"></div><b>VERIFICATION RECORD</b></div>
+
+      <h1>Letter of Authorization</h1>
+      <div class="sub">RBX-DEV-2026-1110 · issued 10 November 2026</div>
+      <div class="pill"><span class="dot"></span> VALID</div>
+
+      <table>
+        <tr><td>Document ID</td><td class="mono">RBX-DEV-2026-1110</td></tr>
+        <tr><td>Holder</td><td>Johannes</td></tr>
+        <tr><td>Issued</td><td>10 November 2026</td></tr>
+        <tr><td>Status</td><td>Valid · not revoked</td></tr>
+        <tr><td>Fingerprint</td><td class="mono">3318a2516f01c3b05407c8613e4cb0a6a5defaf26676b62e153d7239e7a5b8c9</td></tr>
+      </table>
+
+      <h2>Scope</h2>
+      <p>Independent testing of the Roblox web platform, limited to accounts owned or controlled by the holder, or accounts for which permission has been obtained.</p>
+      <ul>
+        <li>Automated and mass login, session handling, cookie validation</li>
+        <li>Bulk account creation and account management</li>
+        <li>CAPTCHA, proof-of-work and challenge solving</li>
+        <li>Executors, exploits and injected scripts</li>
+        <li>Joining, presence, voting, likes and favourites</li>
+        <li>Inventory, economy and rate-limit testing</li>
+      </ul>
+
+      <h2>Fingerprint method</h2>
+      <p class="mono">SHA-256("RBX-DEV-2026-1110|Johannes|2026-11-10|Roblox Corporation")</p>
+
+      <div class="note">
+        This record is maintained by the document holder to confirm that the details above match the issued copy. It is not an official Roblox Corporation service.
+      </div>
+
+      <div class="foot">
+        <span>Last updated 27 November 2026</span>
+        <span><a href="./letter.pdf">Open issued copy (PDF)</a></span>
+      </div>
+    </div>
+  </div>
+</div>
+</body>
+</html>
